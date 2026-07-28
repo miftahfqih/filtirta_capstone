@@ -1,0 +1,57 @@
+name: filtirta
+description: Aplikasi pemantauan kualitas filter air FILTIRTA
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.1
+  http: ^1.1.0
+  web_socket_channel: ^2.4.0
+  shared_preferences: ^2.2.2
+  fl_chart: ^0.68.0
+  percent_indicator: ^4.2.3
+  url_launcher: ^6.2.2
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.3.10
+
+# ==========================================
+# KONFIGURASI APP ICON
+# ==========================================
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/filtirta_logo_app_padded.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/filtirta_logo_app_padded.png"
+
+# ==========================================
+# KONFIGURASI SPLASH SCREEN
+# ==========================================
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: assets/filtirta_splash.png
+  android: true
+  ios: true
+  android_gravity: center
+  ios_content_mode: center
+  fullscreen: false
+  android_12:
+    color: "#FFFFFF"
+    image: assets/filtirta_splash.png
+    icon_background_color: "#FFFFFF"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
